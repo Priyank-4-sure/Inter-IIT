@@ -1,0 +1,37 @@
+[
+  {
+    "id": "90b3f5a1-d3e7-4c34-a9b1-2a6e4a3f7e1b",
+    "userId": "9e92ed55-e15c-4cb1-b5ee-1e0278f38b35",
+    "title": "How React Works",
+    "description": "React is a powerful JavaScript library developed by Facebook for building dynamic and interactive user interfaces. It allows developers to create reusable UI components that manage their own state, making complex applications easier to develop and maintain. By using a virtual DOM, React optimizes rendering performance and ensures fast user experiences. React supports both class and functional components and has a rich ecosystem of tools and libraries that help bridge backend and frontend seamlessly.",
+    "upvotes": 57
+  },
+  {
+    "id": "1d14cb7e-097d-4a64-b75f-a5f3148c3e9d",
+    "userId": "67240c02-4120-4b9e-8a53-46deb231f1c2",
+    "title": "What is Express.js?",
+    "description": "Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. It offers a thin layer of fundamental web application features without obscuring Node.js features, allowing you to structure a single or multi-page web application with ease. Express helps in handling routes, requests, and middleware with clarity, making it a popular choice for backend development within the JavaScript ecosystem.",
+    "upvotes": 38
+  },
+  {
+    "id": "3f426d97-79cd-4c05-9108-9c3e12dafe6e",
+    "userId": "190e2796-a946-4e87-ab08-2a2f1d04294c",
+    "title": "All About TypeScript",
+    "description": "TypeScript is an open-source language developed and maintained by Microsoft. It is a strict syntactical superset of JavaScript that adds optional static typing, classes, and interfaces, transforming JavaScript into a scalable and developer-friendly language. TypeScript helps catch errors early in the development process through type checking, enables better tooling support like autocompletion and code refactoring, and is widely adopted by large-scale projects to improve maintainability and readability.",
+    "upvotes": 72
+  },
+  {
+    "id": "f9fb5e9b-b2d9-4d71-8f0a-7c6fbb4267e4",
+    "userId": "35da3244-d01f-4a0b-b7ae-c0b4f7f09488",
+    "title": "Understanding GraphQL",
+    "description": "GraphQL is an open-source data query and manipulation language for APIs, originally developed by Facebook. It provides a more efficient and flexible alternative to REST by allowing clients to request exactly what they need and nothing more. With a single endpoint and a strong type system, GraphQL reduces over-fetching and under-fetching of data, improving network performance. Its declarative syntax enables seamless integration with various frontend frameworks, making it a popular choice for modern web and mobile applications.",
+    "upvotes": 45
+  },
+  {
+    "id": "c17a1be2-62ca-45d3-9ff8-83bb8667e902",
+    "userId": "bfb3c7e0-f741-40be-bcfc-186e9c219790",
+    "title": "Introduction to Docker",
+    "description": "Docker is a platform designed to help developers build, share, and run applications inside lightweight, portable containers. Containers package an application’s code along with its dependencies, making it easy to run consistently across environments. This approach simplifies deployment, improves scalability, and accelerates CI/CD workflow. Docker is widely adopted in cloud computing and microservices architecture, helping teams ensure applications run reliably regardless of infrastructure discrepancies or configuration differences.",
+    "upvotes": 84
+  }
+]
